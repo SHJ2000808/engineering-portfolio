@@ -19,7 +19,10 @@
 
 ## 활용 기술
 
-Arduino · Raspberry Pi · ATmega128A · C/C++ · Python · GPIO · PWM · UDP · OrCAD · PSpice · Wireshark
+Arduino · Raspberry Pi · ATmega128A · C · Python · GPIO · PWM · UDP · OrCAD · PSpice · Wireshark
+
+##자격증
+Opic: IM2 , 운전면허1종보통
 
 ## 작성 및 검증 범위
 
