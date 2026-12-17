@@ -22,7 +22,7 @@
 Arduino · Raspberry Pi · ATmega128A · C · Python · GPIO · PWM · UDP · OrCAD · PSpice · Wireshark
 
 ## 자격증
-Opic: IM2 , 운전면허1종보통
+Opic(영어 · IM2) , 운전면허1종보통
 
 ## 작성 및 검증 범위
 
