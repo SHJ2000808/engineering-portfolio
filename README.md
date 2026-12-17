@@ -4,7 +4,7 @@
 
 호서대학교 정보통신공학 전공 · 2027년 2월 졸업 예정
 
-[공개용 PDF 포트폴리오](portfolio/portfolio-public.pdf) · [웹사이트 파일](index.html)
+[공개용 PDF 포트폴리오](portfolio/portfolio-public.pdf)
 
 ## 대표 프로젝트
 
